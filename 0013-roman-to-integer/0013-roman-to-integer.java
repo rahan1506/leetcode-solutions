@@ -1,36 +1,33 @@
 class Solution {
-    static Map<String,Integer> values = new HashMap<>();
-        static {
-            values.put("I",1);
-            values.put("V",5);
-            values.put("X",10);
-            values.put("L",50);
-            values.put("C",100);
-            values.put("D",500);
-            values.put("M",1000);
-            values.put("IV",4);
-            values.put("IX",9);
-            values.put("XL",40);
-            values.put("XC",90);
-            values.put("CD",400);
-            values.put("CM",900);
-        }
     public int romanToInt(String s) {
-            int sum=0;
-            int i=0;
-            while(i<s.length()){
-                if (i<s.length()-1){
-                    String twosymbol = s.substring(i,i+2);
-                    if(values.containsKey(twosymbol)){
-                        sum+=values.get(twosymbol);
-                        i=i+2;
-                        continue;
-                    }
-                }
-                String onesymbol = s.substring(i,i+1);
-                sum+=values.get(onesymbol);
-                i=i+1;
+        int total = 0;
+        int length = s.length();
+        
+        for (int i = 0; i < length; i++) {
+            int currentVal = getVal(s.charAt(i));
+            
+            // If the current value is less than the next value, subtract it
+            if (i < length - 1 && currentVal < getVal(s.charAt(i + 1))) {
+                total -= currentVal;
+            } else {
+                total += currentVal;
             }
-            return sum;
+        }
+        
+        return total;
+    }
+    
+    // Using a switch-case is faster than Map lookup in Java
+    private int getVal(char c) {
+        switch (c) {
+            case 'I': return 1;
+            case 'V': return 5;
+            case 'X': return 10;
+            case 'L': return 50;
+            case 'C': return 100;
+            case 'D': return 500;
+            case 'M': return 1000;
+            default: return 0;
         }
     }
+}
