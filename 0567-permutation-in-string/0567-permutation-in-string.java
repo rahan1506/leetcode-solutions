@@ -1,33 +1,27 @@
 class Solution {
     public boolean checkInclusion(String s1, String s2) {
-        if(s1.length()>s2.length()){
-            return false;
-        }
-        int[] s1map = new int[26];
-        int[] s2map = new int[26];
+        int n1 = s1.length();
+        int n2 = s2.length();
 
-        for(int i=0 ; i<s1.length() ; i++){
-            s1map[s1.charAt(i) - 'a']++;
-            s2map[s2.charAt(i) - 'a']++;
-        }
-        // slide the window through s2 and compare the maps
+        if(n2 < n1) return false;
 
-        for(int i=0; i<s2.length()-s1.length();i++){
-            if(matches(s1map,s2map)){
-                return true;
-            }
-            s2map[s2.charAt(i+s1.length())-'a']++;  //add new character to the window
-            s2map[s2.charAt(i) - 'a']--;  // remove old character from the window
-        }
-        return matches(s1map,s2map);
+        int[] count1 = new int[26];
+        int[] count2 = new int[26];
 
-    }
-    private boolean matches(int[] s1map, int[] s2map){
-        for(int i=0;i<26;i++){
-            if (s1map[i]!=s2map[i]){
-                return false;
-            }
+        for(int i = 0; i < n1; i++){
+            count1[s1.charAt(i) - 'a']++;
+            count2[s2.charAt(i) - 'a']++;
         }
-        return true;
+
+        if(Arrays.equals(count1, count2)) return true;
+
+        for(int i = n1; i < n2; i++){
+            count2[s2.charAt(i) - 'a']++;                 
+            count2[s2.charAt(i - n1) - 'a']--;          
+
+            if(Arrays.equals(count1, count2)) return true;
+        }
+
+        return false;
     }
 }
