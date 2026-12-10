@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/rahan1506/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/rahan1506/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0347-top-k-frequent-elements](https://github.com/rahan1506/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0567-permutation-in-string](https://github.com/rahan1506/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0953-verifying-an-alien-dictionary](https://github.com/rahan1506/leetcode-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 ## Divide and Conquer
 |  |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/rahan1506/leetcode-solutions/tree/master/0013-roman-to-integer) |
+| [0567-permutation-in-string](https://github.com/rahan1506/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0953-verifying-an-alien-dictionary](https://github.com/rahan1506/leetcode-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 ## Union-Find
 |  |
@@ -63,4 +65,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rahan1506/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Two Pointers
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/rahan1506/leetcode-solutions/tree/master/0567-permutation-in-string) |
+## Sliding Window
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/rahan1506/leetcode-solutions/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
