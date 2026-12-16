@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/rahan1506/leetcode-solutions/tree/master/0015-3sum) |
 | [0041-first-missing-positive](https://github.com/rahan1506/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rahan1506/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/rahan1506/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/rahan1506/leetcode-solutions/tree/master/0015-3sum) |
 | [0347-top-k-frequent-elements](https://github.com/rahan1506/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/rahan1506/leetcode-solutions/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/rahan1506/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rahan1506/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0567-permutation-in-string](https://github.com/rahan1506/leetcode-solutions/tree/master/0567-permutation-in-string) |
